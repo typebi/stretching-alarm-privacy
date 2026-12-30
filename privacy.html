@@ -17,11 +17,11 @@
 <main>
 <section lang="en">
 <h1 id="en">Stretching Alarm Privacy Policy</h1>
-<p>Version 4 · Effective December 29, 2026</p>
-<p>Type Bi operates Stretching Alarm ("the app"). The app does not require an account and does not send your alarms or stretch history to the developer. The app uses the Google Mobile Ads SDK, which collects and shares certain data for advertising, analytics, and fraud prevention as described below.</p>
+<p>Version 5 · Effective December 30, 2026</p>
+<p>Type Bi operates Stretching Alarm ("the app"). The app does not require an account and does not send your stored alarm settings or achievement history to the developer; see Section 3 for usage analytics. The app uses the Google Mobile Ads SDK, which collects and shares certain data for advertising, analytics, and fraud prevention as described below.</p>
 <h2>1. Data stored on your device</h2>
-<p>The alarms you create (name, start and end time, interval, days, vibration setting) are stored only on your device. The developer cannot see them, and they are deleted when you uninstall the app. Depending on your Android backup and device-transfer settings, Android may back up or transfer alarm data. Copies in an Android backup are managed through your Google account or device settings.</p>
-<p>Your recent stretch and repair dates, streak count, milestones and optional streak reminder setting are stored on the device and are not sent to the developer or to the ad SDK. Some data may be included in Android backup or device transfer, depending on your version of Android and backup settings. To remove local data, clear the app’s storage in Android settings or uninstall the app. If you choose to share a milestone card, it contains the milestone and app name and is sent only to the sharing destination you select.</p>
+<p>The alarms you create (name, start and end time, interval, days, lunch-break and vibration settings) are stored in the on-device alarm database. The app does not send that database to the developer. Android may back up or transfer the alarm database and restore it when you reinstall the app or change devices, depending on your device and backup settings. Android backup copies are managed through your Google account or device settings.</p>
+<p>Your stored stretch and streak-repair history, cumulative counts and duration, streaks, badges and optional streak reminder setting are kept on your device and are not sent as stored records to the developer or ad SDK. Android backup or device transfer may include durable stretch and achievement history, depending on your device and backup settings. Active timers, notification delivery state, purchase caches and analytics-sharing settings are not included in the app’s Android backup allowlist. To remove local data, clear the app’s storage in Android settings or uninstall the app. If you choose to share a milestone card, it contains the milestone and app name and is sent only to the sharing destination you select.</p>
 <h2>2. Ads (Google AdMob)</h2>
 <p>Google LLC provides Google AdMob and the User Messaging Platform (UMP) used to manage ad privacy choices. The Google Mobile Ads SDK may collect and share IP addresses (which can indicate approximate location), app and ad interactions, crash logs and other diagnostics, and device or account identifiers such as the advertising ID or app set ID. Google uses these data for advertising, analytics, and fraud prevention. The SDK encrypts this data in transit. Where applicable, the app requests your consent through Google’s consent form. When privacy options are available, use the privacy button at the top of the app.</p>
 <ul>
@@ -30,7 +30,7 @@
   <li>You can limit personalized ads by deleting or resetting your advertising ID in your device settings (Settings &gt; Google &gt; Ads).</li>
 </ul>
 <h2>3. Usage analytics in Android test builds</h2>
-<p>Some test builds support optional usage measurement through Google Analytics for Firebase. When Share usage analytics is enabled, we measure app opens and returns, first alarm setup, timer starts and completions, theme previews and purchase activity. Data can include an app-instance identifier, app and device information, country or region inferred from the network connection, and product or purchase information. Our custom events do not contain alarm names, schedules, individual stretch-history records, purchase tokens, or payment details.</p>
+<p>Some test builds support optional usage measurement through Google Analytics for Firebase. In Korean-market test builds, Share usage analytics is enabled by default and can be turned off at any time in Settings. When sharing is enabled, we measure app opens and returns, first alarm setup and subsequent alarm creations, timer starts, completions and cancellations, theme previews and purchase activity. Data can include an app-instance identifier, app and device information, country or region inferred from the network connection, and product or purchase information. The SDK associates events with the app-instance identifier and event times so repeated interactions in an installation can be analyzed. Our custom events do not include alarm names or schedules, the stored streak/achievement history, timer durations, purchase tokens, or payment details.</p>
 <p>While sharing is enabled, the SDK sends measurements to Google LLC over HTTPS as app usage is recorded. Google can process the data outside Korea on its <a href="https://support.google.com/analytics/answer/11598602?hl=en">Analytics infrastructure</a>. See <a href="https://www.google.com/about/datacenters/locations/">Google’s published data center locations</a> and <a href="https://support.google.com/policies/contact/general_privacy_form?hl=en">Google’s privacy contact</a>. Our Analytics property retains event-level data for 2 months and user-level data for 14 months; new activity resets the user retention window. Standard aggregate reports are not subject to that setting.</p>
 <p>In supported builds, turn off Settings &gt; Share usage analytics to stop future usage analytics. This does not affect reminders, timers, or purchases, and does not erase previously sent data or change separate ad privacy choices. For questions or requests about existing data, contact <a href="mailto:privacy@kernelet.com">privacy@kernelet.com</a>.</p>
 <h2>4. In-app purchases and restoring purchases (Google Play)</h2>
@@ -59,15 +59,13 @@
 <hr>
 <section lang="ko">
 <h1 id="ko">스트레칭 알람 개인정보처리방침</h1>
-<p>문서 버전 4 · 2026년 12월 29일 시행</p>
+<p>문서 버전 5 · 2026년 12월 30일 시행</p>
 
-<p>Type Bi는 스트레칭 알람(이하 "앱")을 운영합니다. 앱은 계정 가입을 요구하지 않으며 알람과 스트레칭 기록을 개발자에게 전송하지 않습니다. Google 모바일 광고 SDK는 아래에 설명한 것처럼 광고 제공, 분석 및 부정 사용 방지를 위해 일부 정보를 수집·공유할 수 있습니다.</p>
+<p>Type Bi는 스트레칭 알람(이하 "앱")을 운영합니다. 앱은 계정 가입을 요구하지 않으며 기기에 저장된 알람 설정 및 달성 기록을 개발자에게 전송하지 않습니다. 사용 분석 이벤트는 아래 제3항에 설명합니다. Google 모바일 광고 SDK는 아래에 설명한 것처럼 광고 제공, 분석 및 부정 사용 방지를 위해 일부 정보를 수집·공유할 수 있습니다.</p>
 
 <h2>1. 앱이 기기에 저장하는 정보</h2>
-<p>사용자가 만든 알람(이름, 시작·종료 시각, 간격, 요일, 진동 설정)은 기기 안에만 저장됩니다.
-개발자는 이 정보를 볼 수 없으며, 앱을 삭제하면 함께 지워집니다.
-Android 백업·기기 이전 설정에 따라 알람 데이터가 백업되거나 새 기기로 이전될 수 있습니다. Android 백업 사본은 Google 계정 또는 기기 설정에서 관리할 수 있습니다.</p>
-<p>최근 스트레칭 완료 및 복구 날짜, 스트릭 일수, 달성 기록과 선택형 알림 설정은 기기에 저장되며, 앱은 이를 개발자나 광고 SDK에 전송하지 않습니다. Android 버전과 백업 설정에 따라 일부 정보가 백업되거나 기기 이전에 포함될 수 있습니다. 기기에 저장된 정보는 Android 설정에서 앱 저장공간을 지우거나 앱을 삭제해 제거할 수 있습니다. 달성 카드를 직접 공유하면 달성 일수와 앱 이름이 담긴 이미지가 내가 선택한 공유 대상으로 전달됩니다.</p>
+<p>사용자가 만든 알람(이름, 시작·종료 시각, 간격, 요일, 점심 휴식 시간, 진동 설정)은 기기의 알람 데이터베이스에 저장됩니다. 앱은 이 데이터베이스를 개발자에게 전송하지 않습니다. Android 기기 및 백업 설정에 따라 알람 데이터베이스가 백업·이전되고 앱 재설치나 기기 변경 시 복원될 수 있습니다. Android 백업 사본은 Google 계정 또는 기기 설정에서 관리할 수 있습니다.</p>
+<p>저장된 스트레칭 및 스트릭 복구 기록, 누적 횟수와 시간, 스트릭, 배지와 선택형 연속 기록 알림 설정은 기기에 보관되며, 앱은 저장된 기록을 개발자나 광고 SDK에 전송하지 않습니다. 기기 및 백업 설정에 따라 스트레칭 및 달성 기록이 Android 백업 또는 기기 이전에 포함될 수 있습니다. 진행 중인 타이머, 알림 전달 상태, 구매 권한 캐시 및 사용 분석 공유 설정은 앱의 Android 백업 허용 대상에 포함되지 않습니다. 기기에 저장된 정보는 Android 설정에서 앱 저장공간을 지우거나 앱을 삭제해 제거할 수 있습니다. 달성 카드를 직접 공유하면 달성 일수와 앱 이름이 담긴 이미지가 내가 선택한 공유 대상으로 전달됩니다.</p>
 
 <h2>2. 광고 (Google AdMob)</h2>
 <p>Google LLC는 광고 서비스인 Google AdMob과 광고 관련 개인정보 선택을 관리하는 UMP(사용자 메시지 플랫폼)를 제공합니다. Google 모바일 광고 SDK는 IP 주소(IP에서 추정한 대략적 위치 포함), 앱·광고 상호작용, 비정상 종료 로그와 기타 진단 정보, 광고 ID 및 앱 세트 ID와 같은 기기 또는 계정 식별자를 수집·공유할 수 있습니다. Google은 이 정보를 광고 제공, 분석 및 부정 사용 방지에 사용합니다. SDK는 이 데이터를 전송 중 암호화합니다. 동의가 필요한 경우 Google의 동의 화면이 표시되며, 개인정보 보호 옵션이 제공될 때는 앱 상단에서 선택을 바꿀 수 있습니다.</p>
@@ -78,7 +76,7 @@ Android 백업·기기 이전 설정에 따라 알람 데이터가 백업되거�
 </ul>
 
 <h2>3. Android 테스트 버전의 사용 분석</h2>
-<p>일부 테스트 버전에서는 Google Analytics for Firebase로 선택형 사용 분석을 제공합니다. ‘사용 분석 공유’가 켜져 있을 때 앱 실행·재방문, 첫 알람 설정, 타이머 시작·완료, 테마 미리보기와 구매 흐름을 분석합니다. 앱 설치별 식별자, 앱·기기 정보, 네트워크 연결로 추정한 국가·지역, 상품·구매 정보가 포함될 수 있습니다. 앱이 직접 기록하는 분석 이벤트에는 알람 이름·시간표, 개별 스트레칭 기록, 구매 토큰, 결제수단 정보를 담지 않습니다.</p>
+<p>일부 테스트 버전에서는 Google Analytics for Firebase로 선택형 사용 분석을 제공합니다. 한국 시장 테스트 버전에서는 ‘사용 분석 공유’가 기본으로 켜져 있으며 설정에서 언제든지 끌 수 있습니다. 사용 분석이 켜져 있을 때 앱 실행·재방문, 첫 알람 설정 및 이후 알람 생성, 타이머 시작·완료·중단, 테마 미리보기와 구매 흐름을 분석합니다. 앱 설치별 식별자, 앱·기기 정보, 네트워크 연결로 추정한 국가·지역, 상품·구매 정보가 포함될 수 있습니다. SDK는 앱 설치별 식별자와 이벤트 발생 시점을 이용해 같은 설치에서 반복되는 앱 이용 행동을 분석할 수 있습니다. 앱이 직접 기록하는 분석 이벤트에는 알람 이름·시간표, 저장된 스트릭·달성 기록, 타이머 지속 시간, 구매 토큰 또는 결제수단 정보를 담지 않습니다.</p>
 <p>사용 분석이 켜져 있으면 앱 사용 이벤트가 기록될 때 SDK가 HTTPS로 Google LLC에 전송합니다. 정보는 Google의 <a href="https://support.google.com/analytics/answer/11598602?hl=ko">애널리틱스 인프라</a>를 통해 한국 밖에서도 처리될 수 있습니다. <a href="https://www.google.com/about/datacenters/locations/">Google 공개 데이터센터 위치</a>와 <a href="https://support.google.com/policies/contact/general_privacy_form?hl=ko">Google 개인정보 문의</a>를 참고해 주세요. 이 앱의 애널리틱스 속성은 이벤트 데이터를 2개월, 사용자 데이터를 14개월 보관하도록 설정되어 있으며 새 활동이 있으면 사용자 데이터의 보관 기간이 다시 시작됩니다. 표준 집계 보고서에는 이 기간이 적용되지 않습니다.</p>
 <p>지원 버전에서 설정 &gt; ‘사용 분석 공유’를 끄면 이후 사용 분석을 멈출 수 있습니다. 꺼도 알림·타이머·구매에는 영향이 없고, 이미 전송된 정보가 삭제되거나 별도의 광고 개인정보 설정이 바뀌지는 않습니다. 이미 수집된 정보에 관한 문의나 요청은 <a href="mailto:privacy@kernelet.com">privacy@kernelet.com</a>으로 보내 주세요.</p>
 <h2>4. 인앱 구매 및 구매 복원 (Google Play)</h2>
@@ -92,7 +90,7 @@ Android 백업·기기 이전 설정에 따라 알람 데이터가 백업되거�
   <li>알람 및 리마인더(정확한 알람): 정해진 시각에 알림을 보내기 위해 사용합니다.</li>
   <li>부팅 완료 수신: 휴대폰을 다시 켠 뒤에도 알람을 유지하기 위해 사용합니다.</li>
   <li>진동: 스트레칭 타이머가 끝났을 때 알려 주기 위해 사용합니다.</li>
-  <li>인터넷: 광고를 불러오고 Google Play 구매 및 복원에 사용합니다.</li>
+  <li>인터넷: 광고, 사용 분석(켜져 있는 경우), Google Play 구매 및 복원에 사용합니다.</li>
 </ul>
 
 <h2>6. 보관, 삭제 및 이용자 선택</h2>
